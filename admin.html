@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+
+<style>
+body{
+font-family:Arial;
+background:#020617;
+color:white;
+padding:20px;
+}
+
+input,button{
+padding:10px;
+margin:5px;
+border-radius:6px;
+border:none;
+}
+
+button{
+background:#7c3aed;
+color:white;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+margin-top:15px;
+border-radius:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Rain Shin Admin Control</h2>
+
+<div class="card">
+
+<h3>Update Balance</h3>
+
+<input id="btc" placeholder="BTC amount">
+<button onclick="save()">Save</button>
+
+</div>
+
+<script>
+
+function save(){
+
+localStorage.setItem("btc",
+document.getElementById("btc").value)
+
+alert("Saved!")
+
+}
+
+</script>
+
+</body>
+</html>
